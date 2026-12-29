@@ -37,7 +37,7 @@ Don't name the repository `carplay`: the main DashLink site already uses `/carpl
 
 Create a release in the same repository with a tag such as `v1.0.1`, and attach the `.apk`. The download page finds the
 newest release that has an APK (pre-releases count) and shows its version, size and date. No page needs editing.
-Until there is one, the page offers the waitlist instead.
+Until there is one, the page offers email and WhatsApp instead.
 
 ## Copy rules
 
