@@ -9,7 +9,7 @@ A static site: plain HTML, one stylesheet and one script. There is nothing to bu
 | `support/` | Setup guide, fixes, contact and open source credits |
 | `privacy/` | Privacy policy for the app and this site |
 | `404.html` | GitHub Pages error page |
-| `assets/` | `site.css`, `site.js`, `icons.svg`, fonts (OFL) and images |
+| `assets/` | `site.css`, `site.js`, `icons.svg`, fonts (OFL) and images. Apple devices show San Francisco; all others load Inter |
 
 The header and footer are repeated in each page, so change them in all five files.
 

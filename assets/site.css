@@ -1,12 +1,14 @@
 /* DashLink CarPlay website. Quiet pages; the colour comes from the CarPlay screen. */
 @font-face{font-family:DL;src:url(fonts/gsf-d800.woff2) format("woff2");font-weight:800;font-display:swap}
+/* Apple devices use their own San Francisco and never download this; everything else gets Inter */
+@font-face{font-family:Inter;src:url(fonts/inter-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
 :root{--bg:#fff;--card:#fff;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--link:#0066cc;--max:1120px;--ease:cubic-bezier(.28,.11,.32,1)}
 .alt{--bg:#f5f5f7;--muted:#68686d}
 .dark,.hero,.home .nav{--bg:#000;--card:#161617;--ink:#f5f5f7;--muted:#a1a1a6;--line:#333336;--link:#4aa3ff}
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:52px}
-body{background:#fff;color:#1d1d1f;font:400 17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Roboto,"Segoe UI",Arial,sans-serif;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:#fff;color:#1d1d1f;font:400 17px/1.47 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,"Helvetica Neue",Roboto,"Segoe UI",Arial,sans-serif;letter-spacing:-.012em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg{display:block;max-width:100%}
 img{height:auto}
 a{color:inherit}
